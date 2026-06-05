@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandra Yaretzy Villegas Santana | Portafolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Font Awesome para íconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVEGACIÓN FIJA ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">SY<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#certificados">Certificados</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== SECCIÓN 1: HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">¡Hola, soy</p>
+      <h1 class="hero-name">Sandra Yaretzy<br />Villegas Santana</h1>
+      <p class="hero-subtitle">
+        Estudiante de Ingeniería en Sistemas<br />
+        <span class="hero-tags">Desarrollo web, bases de datos y aplicaciones con impacto social</span>
+      </p>
+      <a href="#proyectos" class="btn btn-primary" id="verProyectosBtn">
+        <i class="fas fa-code"></i> Ver proyectos
+      </a>
+    </div>
+    <div class="hero-decoration" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+  </section>
+
+  <!-- ===== SECCIÓN 2: SOBRE MÍ ===== -->
+  <section id="sobre-mi" class="section">
+    <div class="container">
+      <h2 class="section-title">Sobre <span>mí</span></h2>
+      <div class="about-grid">
+        <div class="about-avatar" aria-hidden="true">
+          <div class="avatar-circle">
+            <i class="fas fa-user-astronaut"></i>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>
+            Soy estudiante de Ingeniería en Sistemas y una persona a la que le gusta aprender cosas
+            nuevas, especialmente todo lo relacionado con la tecnología y el desarrollo de software.
+            He trabajado en proyectos de desarrollo web, bases de datos y aplicaciones enfocadas en
+            resolver problemas reales. Pero espera... ¿qué significa realmente eso?
+          </p>
+          <p>
+            Me gusta crear aplicaciones y sistemas que puedan ayudar a las personas en su vida
+            diaria. Por ejemplo, he desarrollado ideas de proyectos enfocados en el área de la
+            salud, como herramientas para llevar un control sobre su diagnóstico médico, proyectos
+            para la sustentabilidad del medio ambiente como el diseño de un prototipo de un bote de
+            basura inteligente. Para mí, la programación no solo consiste en escribir código, sino
+            en encontrar soluciones que tengan un impacto positivo.
+          </p>
+          <p class="highlight-text">¿Interesante, no?</p>
+          <p>
+            Además de la tecnología, disfruto aprender sobre temas nuevos, enfrentar desafíos y
+            buscar formas de mejorar mis habilidades. También me gusta la música, pasar tiempo con
+            mis amistades y explorar ideas creativas para convertirlas en proyectos reales.
+          </p>
+          <p>
+            Cada proyecto representa una oportunidad para aprender algo diferente, adquirir
+            experiencia y demostrar de lo que soy capaz. Así que sigue explorando y te mostraré un
+            poco más sobre mí, mis conocimientos y los proyectos en los que he trabajado.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECCIÓN 3: PROYECTOS ===== -->
+  <section id="proyectos" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Mis <span>Proyectos</span></h2>
+      <div class="projects-grid">
+
+        <!-- Proyecto 1 -->
+        <article class="project-card">
+          <div class="project-icon"><i class="fas fa-jedi"></i></div>
+          <h3>Star Wars</h3>
+          <p>Aplicación de consulta de información de la película de Star Wars. Consume la API de SWAPI con Laravel para mostrar personajes, planetas y naves.</p>
+          <div class="project-tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">PHP</span>
+            <span class="tag">API REST</span>
+          </div>
+          <a href="https://github.com/Sandra17-lab/Swapi-Laravel.git" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <i class="fab fa-github"></i> Ver en GitHub
+          </a>
+        </article>
+
+        <!-- Proyecto 2 -->
+        <article class="project-card">
+          <div class="project-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Star Wars (Multi-dispositivo)</h3>
+          <p>Aplicación de consulta de información de Star Wars accesible desde cualquier dispositivo, desarrollada con el stack MERN para máxima compatibilidad.</p>
+          <div class="project-tags">
+            <span class="tag">MongoDB</span>
+            <span class="tag">Express</span>
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+          </div>
+          <a href="https://github.com/Sandra17-lab/Swapi-Mern.git" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <i class="fab fa-github"></i> Ver en GitHub
+          </a>
+        </article>
+
+        <!-- Proyecto 3 -->
+        <article class="project-card">
+          <div class="project-icon"><i class="fas fa-hard-hat"></i></div>
+          <h3>Aplicación para una Mina</h3>
+          <p>Aplicación Android orientada a la gestión de operaciones y control de procesos en entornos mineros. Proyecto colaborativo con enfoque en UX industrial.</p>
+          <div class="project-tags">
+            <span class="tag">Android</span>
+            <span class="tag">Java</span>
+            <span class="tag">Mobile</span>
+          </div>
+          <a href="https://github.com/RequinSoft/MineX-Android.git" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <i class="fab fa-github"></i> Ver en GitHub
+          </a>
+        </article>
+
+        <!-- Proyecto 4 -->
+        <article class="project-card">
+          <div class="project-icon"><i class="fas fa-shopping-cart"></i></div>
+          <h3>Tienda Virtual</h3>
+          <p>Aplicación web de tienda virtual completa, con catálogo de productos, carrito de compras y gestión de inventario.</p>
+          <div class="project-tags">
+            <span class="tag">Web App</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML/CSS</span>
+          </div>
+          <a href="https://github.com/TiendaVirtualWebApp/tiendavirtual-app.git" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <i class="fab fa-github"></i> Ver en GitHub
+          </a>
+        </article>
+
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECCIÓN 4: HABILIDADES ===== -->
+  <section id="habilidades" class="section">
+    <div class="container">
+      <h2 class="section-title">Habilidades <span>Técnicas</span></h2>
+      <div class="skills-list">
+
+        <!-- HTML -->
+        <div class="skill-card">
+          <button class="skill-header" aria-expanded="false">
+            <div class="skill-title">
+              <i class="fab fa-html5 skill-icon html-icon"></i>
+              <span>HTML</span>
+            </div>
+            <span class="skill-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="skill-body" hidden>
+            <p>
+              HTML (HyperText Markup Language) es el lenguaje estándar para crear páginas web.
+              Define la estructura y el contenido de una página mediante el uso de etiquetas y
+              atributos. Es la base fundamental de todo desarrollo web, permitiendo organizar
+              textos, imágenes, enlaces y otros elementos de forma semántica y accesible.
+            </p>
+          </div>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="skill-card">
+          <button class="skill-header" aria-expanded="false">
+            <div class="skill-title">
+              <i class="fab fa-js skill-icon js-icon"></i>
+              <span>JavaScript</span>
+            </div>
+            <span class="skill-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="skill-body" hidden>
+            <p>
+              JavaScript es el lenguaje de programación principal de la web. Permite agregar
+              interactividad, dinamismo y lógica a las páginas web. Con JavaScript puedes
+              manipular el DOM, manejar eventos, realizar peticiones asíncronas (AJAX/Fetch),
+              crear animaciones y mucho más. Es también la base de entornos como Node.js para
+              el desarrollo del lado del servidor.
+            </p>
+          </div>
+        </div>
+
+        <!-- Python -->
+        <div class="skill-card">
+          <button class="skill-header" aria-expanded="false">
+            <div class="skill-title">
+              <i class="fab fa-python skill-icon python-icon"></i>
+              <span>Python</span>
+            </div>
+            <span class="skill-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="skill-body" hidden>
+            <p>
+              Python es un lenguaje de programación de alto nivel conocido por su sintaxis
+              clara y legible. Es ampliamente utilizado en desarrollo web (Django, Flask),
+              ciencia de datos, inteligencia artificial, automatización y scripting. Su gran
+              ecosistema de librerías lo convierte en una herramienta versátil tanto para
+              principiantes como para desarrolladores avanzados.
+            </p>
+          </div>
+        </div>
+
+        <!-- PHP -->
+        <div class="skill-card">
+          <button class="skill-header" aria-expanded="false">
+            <div class="skill-title">
+              <i class="fab fa-php skill-icon php-icon"></i>
+              <span>PHP</span>
+            </div>
+            <span class="skill-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="skill-body" hidden>
+            <p>
+              PHP es un lenguaje de scripting del lado del servidor especialmente diseñado
+              para el desarrollo web. Se integra fácilmente con HTML y es compatible con la
+              mayoría de servidores y bases de datos. Es la base de frameworks populares como
+              Laravel y Symfony, y potencia plataformas como WordPress. Ideal para construir
+              aplicaciones web dinámicas y sistemas de gestión de contenido.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECCIÓN 5: CERTIFICADOS ===== -->
+  <section id="certificados" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Mis <span>Certificados</span></h2>
+      <p class="section-subtitle">Cursos y capacitaciones que han enriquecido mi formación profesional.</p>
+      <div class="certs-grid">
+        <div class="cert-item">
+          <img src="img/Certificado1.jpeg" alt="Certificado 1 - Sandra Yaretzy Villegas Santana" />
+        </div>
+        <div class="cert-item">
+          <img src="img/Certificado2.jpeg" alt="Certificado 2 - Sandra Yaretzy Villegas Santana" />
+        </div>
+        <div class="cert-item">
+          <img src="img/Certificado3.jpeg" alt="Certificado 3 - Sandra Yaretzy Villegas Santana" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECCIÓN 6: CONTACTO ===== -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <h2 class="section-title">Contacto y <span>Redes</span></h2>
+      <p class="section-subtitle">¿Tienes algún proyecto o idea? ¡Me encantaría escucharte!</p>
+      <div class="contact-grid">
+
+        <a href="https://www.linkedin.com/in/villegas-santana-sandra-yaretzy-716ab1399" target="_blank" rel="noopener noreferrer" class="contact-card linkedin">
+          <i class="fab fa-linkedin"></i>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-sub">Sandra Yaretzy Villegas</span>
+        </a>
+
+        <a href="https://www.instagram.com/sandra_17villegas?igsh=MW15YjVqdWw3MWVnOQ==" target="_blank" rel="noopener noreferrer" class="contact-card instagram">
+          <i class="fab fa-instagram"></i>
+          <span class="contact-label">Instagram</span>
+          <span class="contact-sub">@sandra_17villegas</span>
+        </a>
+
+        <a href="https://github.com/Sandra17-lab" target="_blank" rel="noopener noreferrer" class="contact-card github">
+          <i class="fab fa-github"></i>
+          <span class="contact-label">GitHub</span>
+          <span class="contact-sub">Sandra17-lab</span>
+        </a>
+
+        <a href="mailto:sandra17lunaz@gmail.com" class="contact-card email">
+          <i class="fas fa-envelope"></i>
+          <span class="contact-label">Correo</span>
+          <span class="contact-sub">sandra17lunaz@gmail.com</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© <span id="currentYear"></span> - Sandra Yaretzy Villegas Santana - Portafolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
